@@ -65,5 +65,4 @@ For the CNN extension, accuracy is from host C simulation of the hardware model:
 ## Tools, references and attribution
 
 - Software: AMD Vitis HLS 2023.1 (results), NumPy for training the CNN extension, g++ for host simulation. MNIST is by LeCun, Cortes and Burges.
-- Related work and open-source projects reviewed (AMD `conv_filter`, CNNA, Vitis HLS examples) are discussed in `docs/related_work.md`. No third-party source code is included; see `THIRD_PARTY_NOTICES.md` in the zip.
-- The designs, testbenches and documentation were developed with assistance from an AI assistant (Claude, Anthropic). I ran all the Vitis HLS flows and collected the results on the UCI server.
+- The designs, testbenches and documentation were developed with assistance from AI assistants (Claude, Chatgpt). I ran all the Vitis HLS flows and collected the results on the UCI server.
