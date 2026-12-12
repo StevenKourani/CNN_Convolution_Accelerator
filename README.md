@@ -60,7 +60,6 @@ For the CNN extension, accuracy is from host C simulation of the hardware model:
    python3 scripts/collect_results.py
    ```
    Each script creates its own project under `hls_projects/`, runs C simulation and C synthesis, and writes reports there. `scripts/run_all.sh` runs them in sequence.
-3. The zip's own `README.md` has the full folder structure, the extension scripts and troubleshooting notes.
 
 ## Tools, references and attribution
 
